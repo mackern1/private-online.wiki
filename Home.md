@@ -1,1 +1,1 @@
-Welcome to the private-online wiki!
+[SSR酸酸乳](https://github.com/mackern1/private-online/wiki/ShadowSocksR)
